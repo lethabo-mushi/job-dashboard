@@ -58,15 +58,6 @@ Interactive visualizations are created using Plotly to show:
 The dashboard also displays a preview of the dataset to allow users to explore the raw data.
 
 
-## Project Structure
-
-job-dashboard
-│
-├── app.py
-├── jobs.csv
-└── README.md
-
-
 ## Installation
 
 1. Clone the repository or download the project files.
@@ -106,3 +97,4 @@ This dashboard can be used to explore questions such as:
 Lethabo Mushi
 BSc Computer Science Graduate
 Aspiring Data Scientist
+
